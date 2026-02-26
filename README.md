@@ -15,7 +15,7 @@ An advanced Retrieval-Augmented Generation (RAG) system featuring hybrid search,
 
 ```
 .
-├── app.py              # Gradio web UI (run this for the web interface)
+├── app.py              # Streamlit web UI (run this for the web interface)
 ├── llm.py              # Core RAG system implementation
 ├── requirements.txt    # Python dependencies
 ├── .env               # Environment variables (API keys)
@@ -46,11 +46,11 @@ An advanced Retrieval-Augmented Generation (RAG) system featuring hybrid search,
 
 ## 💻 Usage
 
-### Option 1: Gradio Web UI (Recommended)
+### Option 1:  Web UI (Recommended)
 
 Run the web interface:
 ```powershell
-python app.py
+streamlit run app.py
 ```
 
 Then:
@@ -100,7 +100,7 @@ rag = AdvancedRAGSystem(
 - **BM25**: Keyword-based search
 - **Sentence Transformers**: Embeddings and reranking
 - **Groq**: Fast LLM inference
-- **Gradio**: Web UI framework
+- **Streamlit**: Web UI framework
 
 ## 📄 License
 
@@ -120,3 +120,4 @@ This project is open source and available for educational purposes.
 ## 🤝 Contributing
 
 Feel free to open issues or submit pull requests for improvements!
+
